@@ -4,25 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
-      "server": "45.158.185.172",
-      "server_port": 443,
-      "uuid": "698b212d-ca12-4794-8256-252a6e1b4533",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20165,
+      "password": "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9",
       "tls": {
         "enabled": true,
-        "server_name": "z5n1.vpnpolar.online",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/beeline",
-        "headers": {
-          "Host": "z5n1.vpnpolar.online"
-        }
+        "server_name": "hk.catxstar.com",
+        "insecure": false
       }
     },
     {

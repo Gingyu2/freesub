@@ -5,19 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 45.158.185.172
-  port: 443
+  server: sclass-01.catcat321.com
+  port: 20165
   udp: true
-  type: vless
-  uuid: 698b212d-ca12-4794-8256-252a6e1b4533
-  tls: true
-  servername: z5n1.vpnpolar.online
+  type: trojan
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: hk.catxstar.com
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /beeline
-    headers:
-      Host: z5n1.vpnpolar.online
 proxy-groups:
 - name: PROXIES
   type: select
